@@ -27,3 +27,8 @@ variable "private_key_name" {
 #   default = "splunk-key"
 
 }
+
+variable "novm" {
+    type = number
+  
+}
